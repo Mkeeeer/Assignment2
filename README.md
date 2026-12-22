@@ -26,7 +26,7 @@ javac *.java
 java Main
 
 4. Program Output
-![Program output](docs/screenshots/output.png)
+![Program output](screenshots/output.png)
 
 5. Reflection
 Inheritance helps me avoid repeating the same code in different
